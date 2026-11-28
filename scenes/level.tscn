@@ -83,6 +83,23 @@ theme_override_fonts/font = ExtResource("2_w8frs")
 theme_override_font_sizes/font_size = 26
 text = "Leaderboard"
 
+[node name="Name" type="Label" parent="Control" unique_id=1633240081]
+layout_mode = 0
+offset_left = 447.0
+offset_top = 369.0
+offset_right = 534.0
+offset_bottom = 402.0
+theme_override_fonts/font = ExtResource("2_w8frs")
+theme_override_font_sizes/font_size = 26
+text = "Name:"
+
+[node name="LineEdit" type="LineEdit" parent="Control" unique_id=1233638557]
+layout_mode = 0
+offset_left = 541.0
+offset_top = 370.0
+offset_right = 687.5
+offset_bottom = 401.0
+
 [connection signal="pressed" from="Control/Submit" to="." method="_on_submit_pressed"]
 [connection signal="pressed" from="Control/Back" to="." method="_on_back_pressed"]
 [connection signal="pressed" from="Control/LeaderboardButton" to="." method="_on_leaderboard_button_pressed"]

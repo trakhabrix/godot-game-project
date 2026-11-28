@@ -1,7 +1,6 @@
 [gd_scene format=3 uid="uid://b743kd285e1yi"]
 
 [ext_resource type="Script" uid="uid://uaja2yjb0obl" path="res://scripts/leaderboard.gd" id="1_8lgqg"]
-[ext_resource type="Script" uid="uid://14jqtgmypjmo" path="res://scripts/grid_container.gd" id="2_8lgqg"]
 [ext_resource type="FontFile" uid="uid://bsv6sx46ivvea" path="res://JollyLodger-Regular.ttf" id="2_e4dr1"]
 [ext_resource type="FontFile" uid="uid://c4vf4vvkv8ei1" path="res://Jersey10-Regular.ttf" id="4_jfen3"]
 
@@ -51,16 +50,18 @@ theme_override_fonts/font = ExtResource("2_e4dr1")
 theme_override_font_sizes/font_size = 64
 text = "Score"
 
-[node name="GridContainer" type="GridContainer" parent="." unique_id=680313022]
+[node name="ScrollContainer" type="ScrollContainer" parent="." unique_id=1826403123]
 layout_mode = 0
-offset_left = 137.0
-offset_top = 122.0
-offset_right = 1021.0
-offset_bottom = 552.0
+offset_left = 72.0
+offset_top = 129.0
+offset_right = 1067.0
+offset_bottom = 604.0
+
+[node name="GridContainer" type="GridContainer" parent="ScrollContainer" unique_id=680313022]
+layout_mode = 2
 theme_override_constants/h_separation = 427
 theme_override_constants/v_separation = 120
 columns = 3
-script = ExtResource("2_8lgqg")
 
 [node name="Button" type="Button" parent="." unique_id=307670082]
 layout_mode = 0

@@ -17,13 +17,6 @@ func update_score(score: int) -> void:
 	if has_node("ScoreLabel"):
 		$ScoreLabel.text = str(score)
 
-func save_run_score(custom_score: int = -1) -> void:
-	var final_name := Global.player_name if not Global.player_name.is_empty() else "Player"
-	var final_score := custom_score if custom_score >= 0 else Global.score
-	if final_score > 0:
-		var sw_result: Dictionary = await SilentWolf.Scores.save_score(final_name, final_score).sw_save_score_complete
-		print("Saved Score result: ", sw_result)
-		
 func show_game_over() -> void:
 	if has_node("StartButton"):
 		$StartButton.hide()
@@ -33,8 +26,6 @@ func show_game_over() -> void:
 		var parsed := int($ScoreLabel.text.replace("Score:", "").strip_edges())
 		if parsed > 0:
 			Global.score = parsed
-	
-	await save_run_score()
 	
 	var tree := get_tree()
 	if tree:
