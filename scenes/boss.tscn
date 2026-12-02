@@ -34,21 +34,20 @@ height = 13.5
 collision_mask = 0
 gravity_scale = 0.0
 script = ExtResource("1_r3bxh")
-metadata/_edit_group_ = true
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1923114767]
-scale = Vector2(12, 12)
+scale = Vector2(4, 4)
 sprite_frames = SubResource("SpriteFrames_bh3b2")
 frame_progress = 0.8450722
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1070441824]
 position = Vector2(-0.75, 0)
-scale = Vector2(12, 12)
+scale = Vector2(4, 4)
 shape = SubResource("CapsuleShape2D_74n86")
 
 [node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=1049827612]
-position = Vector2(0, -8)
-scale = Vector2(12, 12)
+position = Vector2(0, -5)
+scale = Vector2(4, 4)
 rect = Rect2(-6, -5.25, 11.5, 13)
 
 [connection signal="screen_exited" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_exited"]
