@@ -37,6 +37,7 @@ func new_game():
 func _on_mob_timer_timeout() -> void:
 # Spawn Ghost
 	if elapsed_time >= 0:
+		
 		# Create a new instance of the Ghost scene
 		var ghost = ghost_scene.instantiate()
 		
@@ -64,6 +65,7 @@ func _on_mob_timer_timeout() -> void:
 		
 		# Summon the ghost
 		add_child(ghost)
+		
 #Spawn Bat
 	if elapsed_time >= 10:
 		# Create a new instance of the Bat scene
