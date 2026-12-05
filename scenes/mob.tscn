@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b1bjby5wxvfiu"]
 
-[ext_resource type="Script" uid="uid://c0lcdrebekocs" path="res://scripts/mob.gd" id="1_1qmh0"]
+[ext_resource type="Script" uid="uid://c0lcdrebekocs" path="res://scripts/ghost.gd" id="1_1qmh0"]
 [ext_resource type="Texture2D" uid="uid://td4lus01rgtf" path="res://assets/halloween-pack/sprites/spritesheet.png" id="4_h8ps3"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ebxvl"]
