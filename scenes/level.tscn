@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://l3vgq63igoar" path="res://scripts/level.gd" id="1_w7c3h"]
 [ext_resource type="FontFile" uid="uid://c4vf4vvkv8ei1" path="res://Jersey10-Regular.ttf" id="2_w8frs"]
 [ext_resource type="FontFile" uid="uid://bsv6sx46ivvea" path="res://JollyLodger-Regular.ttf" id="3_mx8sn"]
+[ext_resource type="Texture2D" uid="uid://do7yx3afm3xa3" path="res://assets/art/previous.png" id="4_mx8sn"]
 
 [node name="Level" type="Node2D" unique_id=504946856]
 script = ExtResource("1_w7c3h")
@@ -58,11 +59,13 @@ text = "Submit"
 layout_mode = 0
 offset_left = 24.0
 offset_top = 16.0
-offset_right = 113.0
-offset_bottom = 59.0
+offset_right = 99.0
+offset_bottom = 73.0
 theme_override_fonts/font = ExtResource("2_w8frs")
 theme_override_font_sizes/font_size = 25
-text = "Back"
+icon = ExtResource("4_mx8sn")
+flat = true
+expand_icon = true
 
 [node name="LeaderboardButton" type="Button" parent="Control" unique_id=1496998634]
 layout_mode = 1

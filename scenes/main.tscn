@@ -256,22 +256,6 @@ data = PackedByteArray("cW9hZgABnXACAKxEFAAQKAAAAAAAAAAAAAAAAOAAQAAAAAAAAAAAAAAA
 format = 3
 stereo = true
 
-[sub_resource type="SegmentShape2D" id="SegmentShape2D_1vivr"]
-a = Vector2(42, 574)
-b = Vector2(1108, 577)
-
-[sub_resource type="SegmentShape2D" id="SegmentShape2D_8vrlf"]
-a = Vector2(63, 10)
-b = Vector2(66, 600)
-
-[sub_resource type="SegmentShape2D" id="SegmentShape2D_v5gy4"]
-a = Vector2(40, 41)
-b = Vector2(1111, 41)
-
-[sub_resource type="SegmentShape2D" id="SegmentShape2D_qbdty"]
-a = Vector2(1088, 14)
-b = Vector2(1087, 600)
-
 [node name="Main" type="Node" unique_id=297465719]
 script = ExtResource("1_jyhfs")
 ghost_scene = ExtResource("2_o6xl0")
@@ -328,20 +312,6 @@ stream = SubResource("AudioStreamOggVorbis_1bvp3")
 
 [node name="DeathSound" type="AudioStreamPlayer2D" parent="." unique_id=386112425]
 stream = SubResource("AudioStreamWAV_7mycd")
-
-[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=2042804532]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=2129516769]
-shape = SubResource("SegmentShape2D_1vivr")
-
-[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D" unique_id=1193732582]
-shape = SubResource("SegmentShape2D_8vrlf")
-
-[node name="CollisionShape2D3" type="CollisionShape2D" parent="StaticBody2D" unique_id=1598752526]
-shape = SubResource("SegmentShape2D_v5gy4")
-
-[node name="CollisionShape2D4" type="CollisionShape2D" parent="StaticBody2D" unique_id=1169407487]
-shape = SubResource("SegmentShape2D_qbdty")
 
 [connection signal="hit" from="Player" to="." method="game_over"]
 [connection signal="timeout" from="MobTimer" to="." method="_on_mob_timer_timeout"]
