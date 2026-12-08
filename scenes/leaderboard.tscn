@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://c435mp18ixwnr"]
 
 [ext_resource type="Script" uid="uid://uaja2yjb0obl" path="res://scripts/leaderboard.gd" id="1_mrg81"]
+[ext_resource type="FontFile" uid="uid://c4vf4vvkv8ei1" path="res://Jersey10-Regular.ttf" id="2_wgq7h"]
 
 [node name="Leaderboard" type="Control" unique_id=938843569]
 layout_mode = 3
@@ -15,33 +16,41 @@ script = ExtResource("1_mrg81")
 layout_mode = 0
 offset_right = 1153.0
 offset_bottom = 647.0
-color = Color(0.20392157, 0.14901961, 0.3137255, 1)
+color = Color(0.25021857, 0.14196539, 0.23255795, 1)
 
 [node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=428130484]
 layout_mode = 0
-offset_right = 1152.0
-offset_bottom = 64.0
+offset_left = 72.0
+offset_top = 86.0
+offset_right = 986.0
+offset_bottom = 133.0
 theme_override_constants/separation = 315
 alignment = 1
 
 [node name="Label" type="Label" parent="HBoxContainer" unique_id=1982543324]
 layout_mode = 2
+theme_override_fonts/font = ExtResource("2_wgq7h")
+theme_override_font_sizes/font_size = 43
 text = "Ranking"
 
 [node name="Label2" type="Label" parent="HBoxContainer" unique_id=9895552]
 layout_mode = 2
+theme_override_fonts/font = ExtResource("2_wgq7h")
+theme_override_font_sizes/font_size = 42
 text = "Name"
 
 [node name="Label3" type="Label" parent="HBoxContainer" unique_id=1592714689]
 layout_mode = 2
+theme_override_fonts/font = ExtResource("2_wgq7h")
+theme_override_font_sizes/font_size = 42
 text = "Score"
 
 [node name="ScrollContainer" type="ScrollContainer" parent="." unique_id=997528202]
 layout_mode = 0
-offset_left = 180.0
-offset_top = 61.0
-offset_right = 1065.0
-offset_bottom = 586.0
+offset_left = 122.0
+offset_top = 142.0
+offset_right = 1069.0
+offset_bottom = 569.0
 
 [node name="GridContainer" type="GridContainer" parent="ScrollContainer" unique_id=722740366]
 layout_mode = 2
@@ -51,10 +60,12 @@ columns = 3
 
 [node name="Button" type="Button" parent="." unique_id=201025847]
 layout_mode = 0
-offset_left = 1058.0
-offset_top = -1.0
-offset_right = 1143.0
-offset_bottom = 36.0
+offset_left = 20.0
+offset_top = 13.0
+offset_right = 105.0
+offset_bottom = 50.0
+theme_override_fonts/font = ExtResource("2_wgq7h")
+theme_override_font_sizes/font_size = 25
 text = "Back"
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
