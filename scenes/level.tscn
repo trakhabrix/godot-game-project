@@ -1,0 +1,89 @@
+[gd_scene format=3 uid="uid://cmjpsalsvgp1d"]
+
+[ext_resource type="Script" uid="uid://l3vgq63igoar" path="res://scripts/level.gd" id="1_w7c3h"]
+[ext_resource type="FontFile" uid="uid://chi3kefjfwlgr" path="res://assets/fonts/Xolonium-Regular.ttf" id="2_w8frs"]
+
+[node name="Level" type="Node2D" unique_id=504946856]
+script = ExtResource("1_w7c3h")
+
+[node name="Control" type="Control" parent="." unique_id=126640391]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1155.0
+offset_bottom = 650.0
+
+[node name="BG" type="ColorRect" parent="Control" unique_id=274379869]
+layout_mode = 0
+offset_right = 1151.0
+offset_bottom = 650.0
+color = Color(0.39688927, 0.39688927, 0.39688924, 1)
+
+[node name="Score" type="Label" parent="Control" unique_id=1916270393]
+layout_mode = 0
+offset_left = 506.0
+offset_top = 298.0
+offset_right = 671.0
+offset_bottom = 358.0
+theme_override_fonts/font = ExtResource("2_w8frs")
+theme_override_font_sizes/font_size = 49
+text = "Score:"
+
+[node name="Message" type="Label" parent="Control" unique_id=378303650]
+layout_mode = 0
+offset_left = 339.0
+offset_top = 180.0
+offset_right = 827.0
+offset_bottom = 264.0
+theme_override_fonts/font = ExtResource("2_w8frs")
+theme_override_font_sizes/font_size = 69
+text = "GAME OVER!"
+
+[node name="Submit" type="Button" parent="Control" unique_id=330163386]
+layout_mode = 0
+offset_left = 512.0
+offset_top = 492.0
+offset_right = 654.0
+offset_bottom = 548.0
+theme_override_fonts/font = ExtResource("2_w8frs")
+theme_override_font_sizes/font_size = 33
+text = "Submit"
+
+[node name="Back" type="Button" parent="Control" unique_id=1783387170]
+layout_mode = 0
+offset_left = 1031.0
+offset_top = -2.0
+offset_right = 1142.0
+offset_bottom = 39.0
+theme_override_font_sizes/font_size = 25
+text = "Back"
+
+[node name="LeaderboardButton" type="Button" parent="Control" unique_id=1496998634]
+layout_mode = 0
+offset_left = 415.0
+offset_top = -2.0
+offset_right = 744.0
+offset_bottom = 74.0
+theme_override_fonts/font = ExtResource("2_w8frs")
+theme_override_font_sizes/font_size = 48
+text = "Leaderboard"
+
+[node name="Name" type="Label" parent="Control" unique_id=973934226]
+layout_mode = 0
+offset_left = 391.0
+offset_top = 422.0
+offset_right = 528.0
+offset_bottom = 479.0
+theme_override_fonts/font = ExtResource("2_w8frs")
+theme_override_font_sizes/font_size = 41
+text = "Name:"
+
+[node name="LineEdit" type="LineEdit" parent="Control" unique_id=738849181]
+layout_mode = 0
+offset_left = 538.0
+offset_top = 419.0
+offset_right = 718.0
+offset_bottom = 473.0
+
+[connection signal="pressed" from="Control/Submit" to="." method="_on_submit_pressed"]
+[connection signal="pressed" from="Control/Back" to="." method="_on_back_pressed"]
+[connection signal="pressed" from="Control/LeaderboardButton" to="." method="_on_leaderboard_button_pressed"]

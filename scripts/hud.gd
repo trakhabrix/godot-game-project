@@ -12,23 +12,43 @@ func show_message(text):
 	$Message.show()
 	$MessageTimer.start()
 	
-func show_game_over():
-	show_message("Game Over")
-	# Wait until the MessageTimer has counted down.
-	await $MessageTimer.timeout
-
-	$Message.text = "Wacko Dungeon!"
-	$Message.show()
-	# Make a one-shot timer and wait for it to finish.
-	await get_tree().create_timer(1.0).timeout
-	$StartButton.show()
+func update_score(score: int) -> void:
+	Global.score = score
+	if has_node("ScoreLabel"):
+		$ScoreLabel.text = str(score)
 	
-func update_score(score):
-	$ScoreLabel.text = str(score)
+func show_game_over() -> void:
+	if has_node("StartButton"):
+		$StartButton.hide()
+	if has_node("Leaderboard"):
+		$Leaderboard.hide()
+	if has_node("ScoreLabel"):
+		var parsed := int($ScoreLabel.text.replace("Score:", "").strip_edges())
+		if parsed > 0:
+			Global.score = parsed
+	
+	var tree := get_tree()
+	if tree:
+		await tree.create_timer(0.5).timeout
+		tree.change_scene_to_file("res://scenes/level.tscn")
 	
 func _on_start_button_pressed() -> void:
 	$StartButton.hide()
+	$Leaderboard.hide()
 	start_game.emit()
 
 func _on_message_timer_timeout() -> void:
 	$Message.hide()
+
+func _on_leaderboard_pressed() -> void:
+	$StartButton.hide()
+	$Leaderboard.hide()
+	var leaderboard_scene := preload("res://scenes/leaderboard.tscn").instantiate()
+	leaderboard_scene.tree_exited.connect(_on_leaderboard_closed)
+	add_child(leaderboard_scene)
+
+func _on_leaderboard_closed() -> void:
+	if has_node("StartButton"):
+		$StartButton.show()
+	if has_node("Leaderboard"):
+		$Leaderboard.show()

@@ -15,9 +15,18 @@ run/main_scene="uid://c1fbxfbsuujbp"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 
+[autoload]
+
+Global="*uid://cx28uidaijd3k"
+SilentWolf="*uid://cv0icqhxluiwi"
+
 [display]
 
 window/stretch/mode="canvas_items"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/silent_wolf/plugin.cfg")
 
 [input]
 

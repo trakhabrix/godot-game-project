@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://c435mp18ixwnr"]
+
+[ext_resource type="Script" uid="uid://uaja2yjb0obl" path="res://scripts/leaderboard.gd" id="1_mrg81"]
+
+[node name="Leaderboard" type="Control" unique_id=938843569]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_mrg81")
+
+[node name="BG" type="ColorRect" parent="." unique_id=1910907145]
+layout_mode = 0
+offset_right = 1153.0
+offset_bottom = 647.0
+color = Color(0.20392157, 0.14901961, 0.3137255, 1)
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=428130484]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 64.0
+theme_override_constants/separation = 315
+alignment = 1
+
+[node name="Label" type="Label" parent="HBoxContainer" unique_id=1982543324]
+layout_mode = 2
+text = "Ranking"
+
+[node name="Label2" type="Label" parent="HBoxContainer" unique_id=9895552]
+layout_mode = 2
+text = "Name"
+
+[node name="Label3" type="Label" parent="HBoxContainer" unique_id=1592714689]
+layout_mode = 2
+text = "Score"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="." unique_id=997528202]
+layout_mode = 0
+offset_left = 180.0
+offset_top = 61.0
+offset_right = 1065.0
+offset_bottom = 586.0
+
+[node name="GridContainer" type="GridContainer" parent="ScrollContainer" unique_id=722740366]
+layout_mode = 2
+theme_override_constants/h_separation = 339
+theme_override_constants/v_separation = 28
+columns = 3
+
+[node name="Button" type="Button" parent="." unique_id=201025847]
+layout_mode = 0
+offset_left = 1058.0
+offset_top = -1.0
+offset_right = 1143.0
+offset_bottom = 36.0
+text = "Back"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

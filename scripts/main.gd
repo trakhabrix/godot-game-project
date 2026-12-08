@@ -6,13 +6,17 @@ extends Node
 @export var boss_scene: PackedScene
 
 var elapsed_time = 0
-var score
+var score: int = 0
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	pass
 
 func game_over() -> void:
+	if Engine.has_singleton("Global") or has_node("/root/Global"):
+		var global_node := get_node("/root/Global")
+		if "score" in global_node:
+			global_node.score = int(score)
 	$HUD.show_game_over()
 	$ScoreTimer.stop()
 	$MobTimer.stop()
