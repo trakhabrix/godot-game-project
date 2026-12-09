@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://c435mp18ixwnr"]
 
 [ext_resource type="Script" uid="uid://uaja2yjb0obl" path="res://scripts/leaderboard.gd" id="1_mrg81"]
-[ext_resource type="FontFile" uid="uid://c4vf4vvkv8ei1" path="res://Jersey10-Regular.ttf" id="2_wgq7h"]
+[ext_resource type="FontFile" uid="uid://c4vf4vvkv8ei1" path="res://assets/fonts/Jersey10-Regular.ttf" id="2_wgq7h"]
 [ext_resource type="Texture2D" uid="uid://do7yx3afm3xa3" path="res://assets/art/previous.png" id="3_8lgqg"]
 
 [node name="Leaderboard" type="Control" unique_id=938843569]

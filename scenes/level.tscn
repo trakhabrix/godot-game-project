@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://cmjpsalsvgp1d"]
 
 [ext_resource type="Script" uid="uid://l3vgq63igoar" path="res://scripts/level.gd" id="1_w7c3h"]
-[ext_resource type="FontFile" uid="uid://c4vf4vvkv8ei1" path="res://Jersey10-Regular.ttf" id="2_w8frs"]
-[ext_resource type="FontFile" uid="uid://bsv6sx46ivvea" path="res://JollyLodger-Regular.ttf" id="3_mx8sn"]
+[ext_resource type="FontFile" uid="uid://c4vf4vvkv8ei1" path="res://assets/fonts/Jersey10-Regular.ttf" id="2_w8frs"]
+[ext_resource type="FontFile" uid="uid://bsv6sx46ivvea" path="res://assets/fonts/JollyLodger-Regular.ttf" id="3_mx8sn"]
 [ext_resource type="Texture2D" uid="uid://do7yx3afm3xa3" path="res://assets/art/previous.png" id="4_mx8sn"]
 
 [node name="Level" type="Node2D" unique_id=504946856]

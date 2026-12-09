@@ -3,12 +3,12 @@
 importer="font_data_dynamic"
 type="FontFile"
 uid="uid://bsv6sx46ivvea"
-path="res://.godot/imported/JollyLodger-Regular.ttf-15db0bce3d038134d19a4e75ca7f9e26.fontdata"
+path="res://.godot/imported/JollyLodger-Regular.ttf-f8e01035eb17d1165a153e32b49d5645.fontdata"
 
 [deps]
 
-source_file="res://JollyLodger-Regular.ttf"
-dest_files=["res://.godot/imported/JollyLodger-Regular.ttf-15db0bce3d038134d19a4e75ca7f9e26.fontdata"]
+source_file="res://assets/fonts/JollyLodger-Regular.ttf"
+dest_files=["res://.godot/imported/JollyLodger-Regular.ttf-f8e01035eb17d1165a153e32b49d5645.fontdata"]
 
 [params]
 

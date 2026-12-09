@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://f6dnel20gd06"]
 
 [ext_resource type="Script" uid="uid://fuf32c53i4nq" path="res://scripts/hud.gd" id="1_64ctp"]
-[ext_resource type="FontFile" uid="uid://c4vf4vvkv8ei1" path="res://Jersey10-Regular.ttf" id="2_5ysmq"]
-[ext_resource type="FontFile" uid="uid://bsv6sx46ivvea" path="res://JollyLodger-Regular.ttf" id="3_6fi6k"]
+[ext_resource type="FontFile" uid="uid://c4vf4vvkv8ei1" path="res://assets/fonts/Jersey10-Regular.ttf" id="2_5ysmq"]
+[ext_resource type="FontFile" uid="uid://bsv6sx46ivvea" path="res://assets/fonts/JollyLodger-Regular.ttf" id="3_6fi6k"]
 
 [sub_resource type="InputEventAction" id="InputEventAction_5vw27"]
 action = &"start_game"
@@ -41,6 +41,7 @@ offset_right = 287.0
 offset_bottom = 44.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_colors/font_color = Color(1, 0, 0, 1)
 theme_override_fonts/font = ExtResource("3_6fi6k")
 theme_override_font_sizes/font_size = 128
 text = "Wacko Dungeon"
